@@ -32,9 +32,11 @@ Lecture 4: Bitcoin Blockchain
 
 Lecture 5: Ethereum Introduction and Transaction Structure
 
-[Lecture Note 6](/files/ZUEL/blockchain_and_digital_money/solidity_variables_functions.pdf),  [Exercises](/files/ZUEL/blockchain_and_digital_money/solidity_exercises/)
+[Lecture Note 6](/files/ZUEL/blockchain_and_digital_money/solidity_variables_functions.pdf)
 
 Lecture 6: Build and Deploy A Smart Contract in Solidity
+
+[Exercise 1](/files/ZUEL/blockchain_and_digital_money/solidity_exercises/Exercise1-Modifiers.sol), [Exercise 2](/files/ZUEL/blockchain_and_digital_money/solidity_exercises/Exercise2-Events.sol), [Exercise 3](/files/ZUEL/blockchain_and_digital_money/solidity_exercises/Exercise3-Loops.sol)
 
 [Lecture Slides 7]
 
