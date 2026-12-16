@@ -12,11 +12,11 @@ location: "Wuhan, China"
 
 ## Lecture Notes
 
-[Lecture Slides 1](https://github.com/Anonymous-Y/my_website/blob/cbcdea155b32a78259d838f9bdd6f71d30e61480/files/ZUEL/blockchain_and_digital_money/intro.pdf)
+[Lecture Slides 1](/files/ZUEL/blockchain_and_digital_money/intro.pdf)
 
 Lecture 1: Introduction to Bitcoin
 
-[Lecture Slides 2](https://github.com/Anonymous-Y/my_website/blob/2a861645fab5ccd4ef87a0423ac8de11db8637ac/files/ZUEL/blockchain_and_digital_money/keys_addresses.pdf)
+[Lecture Slides 2](/files/ZUEL/blockchain_and_digital_money/keys_addresses.pdf)
 
 Lecture 2: Public Key Cryptography and Bitcoin Addresses
 
@@ -28,11 +28,11 @@ Lecture 3: Bitcoin Transactions
 
 Lecture 4: Bitcoin Blockchain
 
-[Lecture Slides 5]
+[Lecture Slides 5](/files/ZUEL/blockchain_and_digital_money/eth_intro_tx.pdf)
 
 Lecture 5: Ethereum Introduction and Transaction Structure
 
-[Lecture Note 6]
+[Lecture Note 6](/files/ZUEL/blockchain_and_digital_money/solidity_variables_functions.pdf)
 
 Lecture 6: Build and Deploy A Smart Contract in Solidity
 
