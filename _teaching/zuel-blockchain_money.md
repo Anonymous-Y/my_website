@@ -52,10 +52,12 @@ Lecture 8: A Brief Introduction to Solana
 
 For your final project, you will collaborate in teams (2-3 members) to explore a topic of your choice related to blockchain technology and digital money. The project aims to allow you to delve deeply into an area of interest, whether through an economic analysis or by developing a coding project that demonstrates practical applications of blockchain concepts. At the end of this semester, each group needs to present their research findings or demonstrate their application.
 
-Detailed final project instructions: [link](https://github.com/Anonymous-Y/my_website/blob/896932a81a76b0f444aa5e503feec0cd69c41006/files/ZUEL/blockchain_and_digital_money/Blockchain_and_Digital_Money_Final_Project.md)
+Detailed final project instructions: [link](/files/ZUEL/blockchain_and_digital_money/Blockchain_and_Digital_Money_Final_Project.md) 
 
-**Final Project Report DUE DATE:** TBD
+Final Project Report Format: Around 20 pages, excluding references and appendices. Use 12-point Times New Roman and 1.5 line spacing.
 
-Please submit your report here: [submission portal]
+**Final Project Report DUE DATE:** 2027-01-10 23:59:00 
+
+Please submit your report here: [submission portal](https://docs.qq.com/form/page/DU1hYbGJsWXRVd05H)
 
 Please send your source code and dataset (if applicable) to my email: yang_zichao@outlook.com
