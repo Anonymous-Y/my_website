@@ -38,7 +38,7 @@ Lecture 6: Build and Deploy A Smart Contract in Solidity
 
 [Exercise 1](/files/ZUEL/blockchain_and_digital_money/solidity_exercises/Exercise1-Modifiers.sol), [Exercise 2](/files/ZUEL/blockchain_and_digital_money/solidity_exercises/Exercise2-Events.sol), [Exercise 3](/files/ZUEL/blockchain_and_digital_money/solidity_exercises/Exercise3-Loops.sol)
 
-[Lecture Slides 7]
+[Lecture Slides 7](/files/ZUEL/blockchain_and_digital_money/eth_account_blocks.pdf)
 
 Lecture 7: Ethereum Account and Blockchain Structure 
 
